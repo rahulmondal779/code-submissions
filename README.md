@@ -107,6 +107,7 @@ Python For Beginners/python-hello-world/submission-0.py
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/rahulmondal779/neetcode-submissions/tree/master/0006-zigzag-conversion) |
 | [0151-reverse-words-in-a-string](https://github.com/rahulmondal779/neetcode-submissions/tree/master/0151-reverse-words-in-a-string) |
 | [0394-decode-string](https://github.com/rahulmondal779/neetcode-submissions/tree/master/0394-decode-string) |
 | [0649-dota2-senate](https://github.com/rahulmondal779/neetcode-submissions/tree/master/0649-dota2-senate) |
